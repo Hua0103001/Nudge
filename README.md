@@ -49,6 +49,8 @@ Nudge 由两个程序组成：Windows 端是常驻系统服务（Rust，无第�
 
 ## 快速开始
 
+> **系统要求**：Windows 端需 **64 位 Windows 10 或 11**（x64）。未提供 32 位版本——32 位 Windows 上主程序无法启动；也未提供 ARM64 原生版本，ARM64 机器（如骁龙 X 系列笔记本）由系统自带的 x64 模拟直接运行。Android 端需 **Android 7.0（API 24）及以上**。
+
 ### 装到电脑上
 
 1. 运行 `dist\NudgeSetup-<版本>.exe`，首屏可改安装位置，默认 `C:\Program Files\Nudge`。
