@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 浅色主题（默认）。深色见 values-night/colors.xml，两者令牌名必须一一对应 -->
+<resources>
+    <!-- 底色：浅色由白到淡蓝的三段渐变 -->
+    <color name="bg_top">#FFFFFF</color>
+    <color name="bg_bottom">#EFF3FA</color>
+    <color name="bg_halo_start">#1A2563EB</color>
+    <color name="bg_halo_end">#00FFFFFF</color>
+
+    <!-- 卡片 -->
+    <color name="card">#FFFFFF</color>
+    <color name="card_soft">#F5F8FD</color>
+    <color name="stroke">#DCE3EF</color>
+    <color name="stroke_soft">#E7ECF5</color>
+    <color name="dialog_fill">#FFFFFF</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#152137</color>
+    <color name="text_secondary">#424F66</color>
+    <color name="text_tertiary">#5C6879</color>
+    <color name="text_hint">#A8B3C4</color>
+
+    <!-- 强调色 -->
+    <color name="icon_muted">#7A879C</color>
+    <color name="icon_bright">#0A7D90</color>
+
+    <!-- 强调色：浅底上整体压深两级以保对比度 -->
+    <color name="accent">#0A7D90</color>
+    <color name="accent_blue">#2563EB</color>
+    <color name="accent_purple">#5B45D6</color>
+    <color name="accent_mid">#1786A8</color>
+    <color name="accent_dim">#D6EAEE</color>
+
+    <!-- 状态 -->
+    <color name="online">#12935B</color>
+    <color name="online_bg">#E7F5ED</color>
+    <color name="online_stroke">#BCE2CD</color>
+    <color name="offline">#D2453F</color>
+    <color name="offline_bg">#FBEBEA</color>
+    <color name="offline_stroke">#F0C6C2</color>
+    <color name="warn">#B26A05</color>
+    <color name="chip_unknown_fill">#EFF2F8</color>
+    <color name="chip_unknown_stroke">#DCE3EF</color>
+
+    <!-- 输入框 -->
+    <color name="input_fill">#F5F8FD</color>
+    <color name="input_stroke">#D8E0EC</color>
+
+    <!-- 中央光球 -->
+    <color name="orb_glow_start">#380A7D90</color>
+    <color name="orb_glow_end">#00FFFFFF</color>
+    <color name="orb_inner_start">#FFFFFF</color>
+    <color name="orb_inner_end">#E9F0FA</color>
+    <color name="orb_inner_stroke">#CFDAE9</color>
+    <color name="orb_ring_hole">#FFFFFF</color>
+
+    <!-- 按钮 -->
+    <color name="ghost_fill">#FFFFFF</color>
+    <color name="ghost_stroke">#D3DCEA</color>
+    <color name="soft_fill">#F1F5FB</color>
+    <color name="soft_stroke">#DCE4F0</color>
+    <color name="danger_fill">#FDF1F0</color>
+    <color name="danger_stroke">#EDC4C1</color>
+    <color name="primary_on">#FFFFFF</color>
+
+    <!-- 进度条与提示条 -->
+    <color name="track">#E3E9F3</color>
+    <color name="toast_fill">#F2FFFFFF</color>
+    <color name="toast_stroke">#D8E0EC</color>
+
+    <!-- 水波纹：浅底上用暗色墨水 -->
+    <color name="ripple_soft">#1F152137</color>
+    <color name="ripple_strong">#33152137</color>
+    <color name="ripple_danger">#26D2453F</color>
+</resources>

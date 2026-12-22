@@ -1,0 +1,21 @@
+[package]
+name = "nudge"
+version = "1.0.0"
+edition = "2021"
+description = "轻唤 · 局域网遥控开关机（Windows 端服务）"
+
+[[bin]]
+name = "Nudge"
+path = "src/main.rs"
+
+[lib]
+name = "nudge"
+path = "src/lib.rs"
+
+# 体积优先：目标 exe 不超过 2 MB
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

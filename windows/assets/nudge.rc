@@ -1,0 +1,37 @@
+// Nudge.exe 的 Windows 资源：程序图标 + 「属性 → 详细信息」版本信息
+// 由 build.rs 调用 windres 编译后链接进 exe，不参与运行时逻辑。
+// 注意：本文件必须是 UTF-8（无 BOM），windres 按 --codepage=65001 读取。
+
+#include <winver.h>
+
+IDI_ICON1 ICON "nudge.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK  0x3fL
+ FILEFLAGS      0x0L
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_APP
+ FILESUBTYPE    VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName",      "轻唤 Nudge"
+            VALUE "FileDescription",  "轻唤 Nudge · 局域网遥控开关机"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "Nudge"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 轻唤 Nudge"
+            VALUE "OriginalFilename", "Nudge.exe"
+            VALUE "ProductName",      "轻唤 Nudge"
+            VALUE "ProductVersion",   "1.0.0.0"
+            VALUE "Comments",         "手机在同一局域网内遥控本机开机、关机"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

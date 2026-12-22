@@ -1,0 +1,19 @@
+* text=auto
+
+*.rs   text eol=lf
+*.kt   text eol=lf
+*.kts  text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.props text eol=lf
+
+# PowerShell 脚本必须保留 UTF-8 BOM：Windows PowerShell 5.1 读取无 BOM 的 UTF-8 时按
+# 本地代码页解码，中文注释与提示会乱码，甚至因吞掉换行导致语法错误。
+*.ps1  text eol=crlf
+*.rc   text eol=crlf
+*.xml  text eol=crlf
+
+*.ico  binary
+*.png  binary

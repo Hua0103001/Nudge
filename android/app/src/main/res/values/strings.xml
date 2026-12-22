@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻唤</string>
+    <string name="settings">设置</string>
+    <string name="timer">定时关机</string>
+    <string name="settings_title">设置</string>
+    <string name="port_label">端口</string>
+    <string name="port_help">默认 39741，要和电脑端 config.toml 里的 port 一致。改完两台都要能通。</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+</resources>

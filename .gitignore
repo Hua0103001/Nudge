@@ -1,0 +1,52 @@
+# 构建产物
+/dist/
+/target/
+/windows/target/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/.kotlin/
+/android/local.properties
+*.exe
+*.apk
+*.idsig
+*.pdb
+*.lib
+*.exp
+*.ilk
+
+# 签名材料：密钥库与口令绝不入库
+*.keystore
+*.jks
+*.pass
+nudge-release.*
+
+# 本地工具链（约 1 GB，不入库）
+/adb/
+/tools/.toolchain/
+
+# 运行时本地数据：含真实配对密钥、设备 ID 与日志
+config.toml
+devices.toml
+service.log*
+/backup/
+/docs/config.backup.toml
+
+# 界面截图与验图（含真实密钥、MAC、内网地址）
+/docs/ui/
+/docs/screens/
+/docs/screenshots/
+
+# Python 缓存（tools/ref_proto.py）
+__pycache__/
+*.pyc
+
+# 编辑器与系统
+.vs/
+.idea/
+.vscode/
+*.user
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
